@@ -43,7 +43,15 @@ I developed Class2Career around three challenges: identifying transferable skill
 <div class="c2-phase"><span>03</span><h3>Reposition</h3><p>Develop portfolio examples, revise career materials and plan the transition.</p></div>
 </div>
 
-![Class2Career three-phase framework](./images/class2career_framework.png)
+<figure style="margin:28px 0;background:#fffdf8;border:1px solid #d8dcd5;padding:24px;">
+<h2 style="margin-top:0;">Your Journey to Tech: The Class2Career Framework</h2>
+<ol style="padding-left:24px;">
+<li><h3>Reflect</h3><p>Identify your unique strengths and pinpoint your most valuable transferable skills from years in the classroom.</p></li>
+<li><h3>Reframe</h3><p>Bridge your rich teaching language with the specific terminology and demands of the tech industry.</p></li>
+<li><h3>Reposition</h3><p>Develop a compelling professional portfolio and confidently launch your exciting new career path in tech.</p></li>
+</ol>
+<figcaption>The future of education is evolving, and so can your career.</figcaption>
+</figure>
 
 ## Who it is for
 
