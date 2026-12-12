@@ -1,36 +1,53 @@
-[Product Experiments Main](https://stacynwigwe.github.io/product-experiments/) | 
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
+<style>
+body {background:#faf8f3;color:#263c3b;font:16px/1.7 system-ui,sans-serif;}
+.wrapper {max-width:920px;width:auto;margin:auto;}
+.wrapper > header,.wrapper > footer {display:none;}
+.wrapper > section {float:none;width:auto;max-width:820px;margin:auto;padding:24px 0;}
+h1,h2,h3 {font-family:Georgia,serif;color:#183e3c;font-weight:normal;}
+h1 {font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.08;margin:18px 0;}
+h2 {font-size:1.8rem;margin-top:36px;}
+a {color:#245e58;text-decoration:underline;}
+.c2-nav {display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #d8dcd5;padding-bottom:16px;}
+.c2-label {font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#526b65;margin-top:32px;}
+.c2-intro {font-size:1.2rem;max-width:680px;}
+.c2-phases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0;}
+.c2-phase {border:1px solid #d8dcd5;padding:20px;background:#fffdf8;}
+.c2-phase h3 {font-size:1.5rem;margin:8px 0;}
+.c2-phase p {margin:0;}
+.c2-action {display:inline-block;background:#183e3c;color:white!important;padding:12px 20px;text-decoration:none;}
+img {max-width:100%;height:auto;}
+@media(max-width:650px){body{padding:20px;}.c2-phases{grid-template-columns:1fr;}.wrapper > section{padding:0;}}
+</style>
+
+<div class="c2-nav"><a href="https://stacynwigwe.github.io/portfolio/">Stacy Nwigwe · Portfolio</a><a href="https://stacynwigwe.github.io/product-experiments/">Product experiments</a></div>
+
 # CLASS SQL Framework
 
 ## Overview
-A 5-step, plain-English method I use to turn messy questions into clean, defensible SQL and clear, decision-ready outputs.
+A five-step method for translating business questions into SQL queries.
 
----
 
 ## Purpose
-Make analytics work fast, accurate, and explainable by guiding stakeholders (and myself) through a consistent sequence from **_question → data → filters → math → output._**
+The sequence helps clarify the metric, identify the data, choose filters and calculations, and present the results.
 
----
 
 ## The Framework (CLASS)
 
-**C — Clarify the Question**  
+**C: Clarify the Question**  
 What exactly are they asking? “Per student? Per grade? Per school? Which timeframe? Which subject?”
 
-**L — Locate the Data**  
+**L: Locate the Data**  
 Which table(s)/files contain the fields you need? Identify keys, grain, and joins.
 
-**A — Apply the Filters**  
+**A: Apply the Filters**  
 Which rows count? (e.g., Math only, last school year, scores > 70, active students)
 
-**S — Select the Calculation**  
+**S: Select the Calculation**  
 What math answers the question? (COUNT, AVG, SUM, % growth, rank, trend)
 
-**S — Show the Results**  
+**S: Show the Results**  
 How should it be presented? (columns, labels, sort, top/bottom N, grouping)
 
----
 
 ## Quick Checklist (copy/paste before you query)
 - **Clarify**: metric, population, timebox, comparison?
@@ -40,9 +57,8 @@ How should it be presented? (columns, labels, sort, top/bottom N, grouping)
 - **Show**: column names, sort order, totals, constraints?
 
  ![CLASS SQL Framework](./images/class_sql_framework.PNG)
-> From question to answer — fast, accurate, explainable.
 
----
+
 
 ## Example (K-12 assessment use case)
 **Ask:** “Which elementary schools improved average Math proficiency year-over-year?”  
@@ -52,7 +68,7 @@ How should it be presented? (columns, labels, sort, top/bottom N, grouping)
 - **S:** AVG(score≥70) as proficiency_rate; calc change = 2024 − 2023.  
 - **S:** Show school_name, 2023_rate, 2024_rate, delta; sort by delta DESC; top 10.
 
-<pre>
+
 **SQL sketch:**
 
 ```sql
@@ -88,4 +104,4 @@ ORDER BY delta DESC
 LIMIT 10;
 ```
  
-<pre>
+
