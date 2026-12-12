@@ -1,108 +1,44 @@
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-🔙 **Return to [Main Data Projects Hub](https://stacynwigwe.github.io/portfolio/projects/)**  
+<style>
+body {background:#faf8f3;color:#263c3b;font:16px/1.7 system-ui,sans-serif;}
+.wrapper {max-width:920px;width:auto;margin:auto;}
+.wrapper > header,.wrapper > footer {display:none;}
+.wrapper > section {float:none;width:auto;max-width:820px;margin:auto;padding:24px 0;}
+h1,h2,h3 {font-family:Georgia,serif;color:#183e3c;font-weight:normal;}
+h1 {font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.08;margin:18px 0;}
+h2 {font-size:1.8rem;margin-top:36px;}
+a {color:#245e58;text-decoration:underline;}
+.c2-nav {display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #d8dcd5;padding-bottom:16px;}
+.c2-label {font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#526b65;margin-top:32px;}
+.c2-intro {font-size:1.2rem;max-width:680px;}
+.c2-phases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0;}
+.c2-phase {border:1px solid #d8dcd5;padding:20px;background:#fffdf8;}
+.c2-phase h3 {font-size:1.5rem;margin:8px 0;}
+.c2-phase p {margin:0;}
+.c2-action {display:inline-block;background:#183e3c;color:white!important;padding:12px 20px;text-decoration:none;}
+img {max-width:100%;height:auto;}
+@media(max-width:650px){body{padding:20px;}.c2-phases{grid-template-columns:1fr;}.wrapper > section{padding:0;}}
+</style>
 
----
-Welcome to my collection of **real-world product experiments**, where systems thinking meets storytelling.
+<div class="c2-nav"><a href="https://stacynwigwe.github.io/portfolio/">Stacy Nwigwe · Portfolio</a><a href="https://stacynwigwe.github.io/product-experiments/">Product experiments</a></div>
 
-Each project here began as a simple question: *“How can structure, creativity, and data come together to make people’s lives easier?”*  
+# Product experiments
 
-This repository showcases my independent work exploring education, technology, and human behavior through the lens of **product strategy, design thinking,** and **operational clarity.**
+Independent projects exploring education, technology, analytics and business design.
 
----
+## Education and career development
 
-# Products
+- [Class2Career](./class2career/): Career transition toolkit for teachers.
+- [Educator Engagement & Impact Strategy](./reviving-educator-ecosystem/): Proposed community and content strategy.
+- [Curriculum implementation writing sample](writing-samples/curriculum_implementation_summary.md): Strategic communication and implementation planning.
 
-### [Educator Engagement & Impact Strategy →](./reviving-educator-ecosystem)
+## Analytics and business concepts
 
-A conceptual strategy that bridges data and storytelling to strengthen educator communities. 
+- [CLASS SQL Framework](./class-sql-framework/): Five-step query planning method.
+- [Snack Boss](./snack-boss/): Vending and snack retail concept.
 
-It reimagines how education brands can honor teachers as thought leaders through authentic storytelling, purposeful data, and peer mentorship. This approach aligns with research and experience showing that systems built with empathy grow stronger and endure through structure.
+## Additional work
 
-- **Focus:** Thought leadership, educator storytelling, data informed strategy, community systems
-- **Outcome:** Framework for educator engagement and brand trust through creator spotlights, research based content, and mentorship collaboration
-- **Tools:** Markdown, Canva, Google Docs, data analysis frameworks
+- [The Poetic Sage](./poetic-sage/): Faith and storytelling experiment.
+- [The Virtual Sage](./virtual-sage/): Digital consulting and operational design.
 
----
-### [Writing Sample →](writing-samples/curriculum_implementation_summary.md) 
-
-This writing sample illustrates my approach to strategic communication: blending clarity, systems thinking, and empathy to drive adoption and change in education.
-
-**Curriculum Implementation Strategy**  
-A concise, real-world reflection on how thoughtful implementation planning transforms educational technology from a compliance task into a catalyst for growth.  
-
----
-
-###  [CLASS SQL Framework →](./class-sql-framework)
-A 5-step system I developed to make SQL querying and data interpretation more explainable for educators and analysts.  
-
-This framework bridges the gap between business questions and database logic, helping teams move from **question → data → insight** with clarity and purpose.
-
-- **Focus:** Data storytelling, SQL logic, explainability  
-- **Outcome:** Reproducible framework for query planning and instructional use  
-- **Method:**  
-  - **C — Clarify** the question: Define the who, what, when, and why before coding  
-  - **L — Locate** the data: Identify which tables and fields contain the needed information  
-  - **A — Apply** filters: Narrow the scope to the relevant records (e.g., subject, date range, thresholds)  
-  - **S — Select** the calculation: Choose the right metric (count, avg, %, rank, trend)  
-  - **S — Show** the results: Present insights clearly with appropriate columns, order, and format  
-- **Tools:** SQL, Power BI, Canva (for visual documentation)  
-
----
-
-###  [Class2Career →](./class2career)
-A roadmap and concept for helping **teachers pivot into tech careers**, turning transferable skills into actionable assets.  
-- **Focus:** EdTech, career transitions, user empathy  
-- **Outcome:** Three-phase framework (Reflect → Reframe → Reposition)  
-- **Tools:** Canva, Google Sheets, Markdown  
-
----
-
-### [The Poetic Sage →](./poetic-sage)
-A creative experiment exploring **faith, healing, and storytelling** through social media.  
-- **Focus:** Emotional storytelling and content design  
-- **Outcome:** 1M+ organic reach, proof of concept for digital engagement
-     - What began as a faith-led storytelling experiment, evolved into The Virtual Sage, a consultancy supporting faith-based educators in transforming their callings into entrepreneurial and nonprofit legacies.
-- **Tools:** Instagram Analytics, Canva, Notion  
-
----
-
-###  [The Virtual Sage →](./virtual-sage)
-A freelance consultancy turned case study in **automation and operational design.**  
-- **Focus:** Client efficiency, workflow automation, and digital strategy  
-- **Outcome:** 10+ hrs saved per week for clients, one TED Talk placement secured through proposal work  
-- **Tools:** Zapier, ClickUp, Smartsheet, SEMrush, MailChimp, Google Analytics, Google Drive, Google Sheets, Wordpress, GoDaddy, Buffer 
-  
----
-
-###  [Snack Boss →](./snack-boss)
-A concept bridging **data analytics and vending entrepreneurship**, rethinking snack access through customer insights.  
-- **Focus:** Product-market fit, user experience, and operations  
-- **Outcome:** Prototype stage, early business model validation  
-- **Tools:** Excel, Canva, Tableau  
-
----
-
-##  My Approach
-
-Across all projects, I approach problem solving as both an **analyst** and a **builder**:
-1. Identify the user pain point  
-2. Gather and analyze data  
-3. Design a structured solution  
-4. Measure, refine, and document  
-
-I believe every great product, digital, physical, or educational, starts with empathy and ends with clarity.
-
----
-
-## Connect
-
-If you’d like to explore collaboration or see how these frameworks translate into organizational systems, you can reach me here:
-- 🌐 [stacynwigwe.github.io/portfolio](https://stacynwigwe.github.io/portfolio)
-- [LinkedIn](https://www.linkedin.com/in/stacy-nwigwe)  
-- ✉️ [stacynwigwe@icloud.com](mailto:stacynwigwe@icloud.com)
-
----
-
-> “Systems are stories told with structure.”  
-> — *Stacy Nwigwe*
+[Main portfolio](https://stacynwigwe.github.io/portfolio/)
