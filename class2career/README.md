@@ -1,116 +1,74 @@
-[Product Experiments Main](https://stacynwigwe.github.io/product-experiments/) | 
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-# Class2Career: The Tech Pivot Roadmap for Teachers  
+<style>
+body {background:#faf8f3;color:#263c3b;font:16px/1.7 system-ui,sans-serif;}
+.wrapper {max-width:920px;width:auto;margin:auto;}
+.wrapper > header,.wrapper > footer {display:none;}
+.wrapper > section {float:none;width:auto;max-width:820px;margin:auto;padding:24px 0;}
+h1,h2,h3 {font-family:Georgia,serif;color:#183e3c;font-weight:normal;}
+h1 {font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.08;margin:18px 0;}
+h2 {font-size:1.8rem;margin-top:36px;}
+a {color:#245e58;text-decoration:underline;}
+.c2-nav {display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #d8dcd5;padding-bottom:16px;}
+.c2-label {font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#526b65;margin-top:32px;}
+.c2-intro {font-size:1.2rem;max-width:680px;}
+.c2-phases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0;}
+.c2-phase {border:1px solid #d8dcd5;padding:20px;background:#fffdf8;}
+.c2-phase h3 {font-size:1.5rem;margin:8px 0;}
+.c2-phase p {margin:0;}
+.c2-action {display:inline-block;background:#183e3c;color:white!important;padding:12px 20px;text-decoration:none;}
+img {max-width:100%;height:auto;}
+@media(max-width:650px){body{padding:20px;}.c2-phases{grid-template-columns:1fr;}.wrapper > section{padding:0;}}
+</style>
 
-## Overview  
-**Class2Career** is a digital transition toolkit that helps educators pivot from the classroom into technology careers with confidence and clarity.  
-Built from my own experience transitioning from teacher → consultant → mentor → IT Business Analyst, this project guides users through a structured, reflective journey that connects their *teaching expertise* to *tech industry opportunities.*
+<div class="c2-nav"><a href="https://stacynwigwe.github.io/portfolio/">Stacy Nwigwe · Portfolio</a><a href="../">Product experiments</a></div>
 
----
-## [Class2Career](https://gamma.app/docs/Class2Career-za23xmbgnh5fee7) 
+<p class="c2-label">Independent product concept · Career development</p>
 
-![Class2Career Framework](./images/class2career_framework.png)
+# Class2Career
 
-**Summary:**  
-A 3-phase roadmap designed to help teachers pivot into tech by applying product-thinking and systems strategy to their career transitions.  
+<p class="c2-intro">A career transition toolkit for teachers exploring opportunities in technology.</p>
 
-**Framework Overview:**  
-1️ **Reflect** — Identify strengths and pinpoint transferable skills from classroom experience.  
+<a class="c2-action" href="https://gamma.app/docs/Class2Career-za23xmbgnh5fee7">Explore the original concept presentation</a>
 
-2️ **Reframe** — Translate teaching language into the technical and analytical language of the tech industry.  
+## Where the idea came from
 
-3️ **Reposition** — Build a professional portfolio and confidently launch a new career path in tech.  
+My own career took me from classroom teaching to consulting, higher education mentoring and IT business analysis. Along the way, I learned how much of my teaching experience was relevant to work in technology, and how difficult it could be to explain that experience to employers in a different industry.
 
-*The future of education is evolving, and so can your career.*
----
+I developed Class2Career around three challenges: identifying transferable skills, describing them in terms employers understand and deciding what to learn or build next.
 
-## Problem  
-Many teachers want to move into tech but don’t know how to begin.  
-They face three common roadblocks:  
-- Uncertainty translating classroom experience into tech-aligned skills  
-- Overwhelm from generic advice not tailored to educators  
-- Lack of a structured plan or roadmap for measurable progress  
+## The framework
 
-**Class2Career** addresses this gap with a system designed *by an educator who’s done it*.
+<div class="c2-phases">
+<div class="c2-phase"><span>01</span><h3>Reflect</h3><p>Review classroom experience, identify strengths and explore relevant technology roles.</p></div>
+<div class="c2-phase"><span>02</span><h3>Reframe</h3><p>Translate existing experience into relevant professional language and identify skill gaps.</p></div>
+<div class="c2-phase"><span>03</span><h3>Reposition</h3><p>Develop portfolio examples, revise career materials and plan the transition.</p></div>
+</div>
 
----
+![Class2Career three-phase framework](./images/class2career_framework.png)
 
-## Mission  
-Empower teachers to transform their transferable skills into a sustainable tech career: bridging the gap between education and technology through systems thinking, reflection, and intentional career design.  
+## Who it is for
 
----
+Teachers, instructional leaders and curriculum specialists considering roles in business analysis, project or product management, learning technology, data analysis or educational technology implementation.
 
-## Solution  
-A 3-phase roadmap that mirrors how teachers already think and plan:  
+## Proposed toolkit
 
-### Phase 1: **Reflect**  
-Identify and translate existing skills using a *Skill Translation Matrix.*  
-> “Lesson Planning → Sprint Planning”  
-> “Student Data → Performance Metrics”  
+| Resource | Purpose |
+| --- | --- |
+| Skill Translation Matrix | Connect classroom activities with relevant professional competencies. |
+| Resume Reframe Kit | Help educators describe their experience in resumes and LinkedIn profiles. |
+| Learning roadmap | Identify role-specific learning needs, including CRM, SQL, BI and Agile where relevant. |
+| Pivot Portfolio | Organize existing work into relevant case studies. |
+| Career planner | Track applications, learning milestones and a 30-60-90 day transition plan. |
 
-### Phase 2: **Reframe**  
-Bridge educational experience with tech language and roles.  
-- Resume and LinkedIn translation templates  
-- Learning path recommendations for tech tools (CRM, SQL, BI, Agile)  
-- Example: “From Classroom Management to Stakeholder Management”  
+For example, a teacher who analyzes student performance data may already have experience interpreting metrics and making evidence-informed decisions. The matrix would help identify that competency while clarifying any additional technical skills required for a target role.
 
-### Phase 3: **Reposition**  
-Build a tech-ready professional identity.  
-- Pivot Portfolio template (turn past projects into case studies)  
-- Career/Application Tracker dashboard in Google Sheets  
-- 30-60-90 Pivot Plan to measure progress  
+## How I would evaluate it
 
----
+I would test the toolkit with educators actively considering a career transition. Useful measures would include confidence in describing transferable skills, completion of career materials, engagement with the resources and time to a first technology interview.
 
-## Users  
-**Primary Users:**  
-Educators, instructional leaders, or curriculum specialists exploring career transitions into roles such as:  
-- Business Analyst  
-- Product or Project Manager  
-- Learning Technologist  
-- Data Analyst  
-- EdTech Implementation Specialist  
+## Project status
 
----
+Class2Career is an independent product concept. The three-phase framework and concept presentation illustrate the proposed experience. The full toolkit and its outcomes have not been validated with users.
 
-## MVP Deliverables  
+Tools used in concept development: Canva, Google Sheets, Markdown, GitHub and ChatGPT.
 
-| Component | Description | Output |
-|------------|--------------|--------|
-| Skill Translator Map | Interactive table linking classroom skills to tech roles | PDF/Google Sheet |
-| Pivot Planner Dashboard | Structured tracker for career milestones | Excel/Notion template |
-| Resume Reframe Kit | Resume + LinkedIn phrasing templates | Downloadable PDF |
-| Class2Career Flow | Visual 3-phase roadmap (Reflect → Reframe → Reposition) | Canva Mockup |
-
----
-
-## Success Metrics  
-- 50% reduction in time-to-first-tech interview  
-- +30% increase in educator confidence (via self-assessment feedback)  
-- Measure engagement via downloads, shares, and educator testimonials  
-
----
-
-##  Impact  
-*Class2Career* doesn’t just help teachers leave the classroom, it helps them see their skills differently.  
-By applying systems thinking to career transitions, educators learn:  
-> “You’re not leaving education, you’re expanding it into new systems.”  
-
----
-
-## Tools Used  
-- Canva (design + visual storytelling)  
-- Google Sheets (career dashboard templates)  
-- Markdown + GitHub (documentation)  
-- ChatGPT (collaborative ideation partner)  
-
----
-
-## Creator  
-**Created by:** Stacy Nwigwe  
-*Educator turned Analyst, Systems Thinker, and Product Storyteller*  
-📍 Sunrise, FL | 🌐 [Portfolio](https://stacynwigwe.github.io/portfolio)  
-
----
-Class2Career is a conceptual project designed to illustrate my approach to product thinking and career transition systems for educators.
+[Return to product experiments](../)
