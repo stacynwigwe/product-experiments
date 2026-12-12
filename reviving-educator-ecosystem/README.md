@@ -1,75 +1,47 @@
-[Product Experiments Main](https://stacynwigwe.github.io/product-experiments/) | 
-[🔙 Back to Portfolio](https://stacynwigwe.github.io/portfolio/)
----
-# Educator Engagement & Impact Strategy Blueprint
+<style>
+body {background:#faf8f3;color:#263c3b;font:16px/1.7 system-ui,sans-serif;}
+.wrapper {max-width:920px;width:auto;margin:auto;}
+.wrapper > header,.wrapper > footer {display:none;}
+.wrapper > section {float:none;width:auto;max-width:820px;margin:auto;padding:24px 0;}
+h1,h2,h3 {font-family:Georgia,serif;color:#183e3c;font-weight:normal;}
+h1 {font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.08;margin:18px 0;}
+h2 {font-size:1.8rem;margin-top:36px;}
+a {color:#245e58;text-decoration:underline;}
+.c2-nav {display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #d8dcd5;padding-bottom:16px;}
+.c2-label {font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#526b65;margin-top:32px;}
+.c2-intro {font-size:1.2rem;max-width:680px;}
+.c2-phases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0;}
+.c2-phase {border:1px solid #d8dcd5;padding:20px;background:#fffdf8;}
+.c2-phase h3 {font-size:1.5rem;margin:8px 0;}
+.c2-phase p {margin:0;}
+.c2-action {display:inline-block;background:#183e3c;color:white!important;padding:12px 20px;text-decoration:none;}
+img {max-width:100%;height:auto;}
+@media(max-width:650px){body{padding:20px;}.c2-phases{grid-template-columns:1fr;}.wrapper > section{padding:0;}}
+</style>
 
-## Overview  
-Educator-focused brands are filled with creativity, yet many overlook the deeper power of community.  
+<div class="c2-nav"><a href="https://stacynwigwe.github.io/portfolio/">Stacy Nwigwe · Portfolio</a><a href="https://stacynwigwe.github.io/product-experiments/">Product experiments</a></div>
 
-This conceptual campaign reimagines how an EdTech marketplace could bridge **data, storytelling,** and **people-centered design** to build trust and visibility.
+# Educator Engagement & Impact Strategy
 
-The goal wasn’t to “increase engagement." It was to **help educators see themselves as innovators**.  
-Because when people feel ownership in the story, they carry it forward.
+An independent campaign concept for an educational technology marketplace, focused on educator participation, content discovery and peer mentorship.
 
----
-
-### Objectives  
-- Reimagine content as a two-way ecosystem led by educators.  
-- Merge analytics with authentic storytelling.  
-- Build sustainable systems for community and mentor growth.  
-- Position the platform as a living learning network, not just a catalog of resources.  
-
----
-
-### Strategy Framework  
+## Proposed strategy
 
 | Pillar | Purpose | Example Applications |
 |--------|----------|----------------------|
-| **Creator Spotlight** | Humanize the brand with educator stories. | “Inside the Creator Studio” blog or short-form video features. |
-| **Data-Driven Insights** | Turn platform data into classroom insights and optimize content visibility for both human and AI-driven discovery.| Quarterly “State of the Educator” reports, trend infographics, or AEO-informed content briefs that help the brand surface in evolving search and answer ecosystems.|
-| **Thought Leadership** | Build credibility through research-based storytelling. | Articles and white papers exploring hybrid learning or equity. |
-| **Mentor Mini-Program** | Encourage peer mentorship among creators. | Guided Q&A sessions or collaborative resource series. |
+| Creator Spotlight | Humanize the brand with educator stories. | “Inside the Creator Studio” blog or short-form video features. |
+| Data-Driven Insights | Turn platform data into classroom insights and optimize content visibility for both human and AI-driven discovery.| Quarterly “State of the Educator” reports, trend infographics, or AEO-informed content briefs that help the brand surface in evolving search and answer ecosystems.|
+| Thought Leadership | Build credibility through research-based storytelling. | Articles and white papers exploring hybrid learning or equity. |
+| Mentor Mini-Program | Encourage peer mentorship among creators. | Guided Q&A sessions or collaborative resource series. |
 
----
 
-### Featured Writing Sample  
-**Title:** *What Educator Search Trends Reveal About Classroom Innovation*  
+## Content examples
 
-Educators are the original innovators, and their searches tell the story of where teaching is headed next.  
-From differentiated learning to inclusive design, their curiosity signals a collective desire to reach every learner.  
+- Creator Spotlight: interviews with educators about their classroom resources and design decisions.
+- Educator trends: reports and infographics informed by platform search and usage data.
+- Research articles: practical discussions of hybrid learning, differentiation and equity.
+- Peer mentorship: guided Q&A sessions and collaborative resource development.
 
-> “The next wave of education brands will succeed when teachers feel seen not just as users, but as contributors shaping the future of learning.”  
+## Evaluation
 
----
-
-### Content Concepts  
-
-**Post 1 – Insight**  
-> *Differentiation is personalization.*  
-> As educators design for diverse classrooms, micro-lessons and choice boards are reshaping instruction.  
-> A data-informed content series could highlight these shifts, and the creators behind them.  
-
-**Post 2 – Community**  
-> *From classroom to creator.*  
-> A monthly Creator Spotlight could celebrate the stories behind innovation: the lessons learned, the small wins, and the shared growth.  
-
-**Post 3 – Reflection**  
-> *Beyond posts, toward purpose.*  
-> Research and storytelling are two sides of the same system. One measures, the other moves.  
-> Together, they create change that lasts.  
-
----
-
-### Hypothetical Impact  
-- 20% increase in organic visibility from insight-driven storytelling  
-- 15% increase in educator retention through mentor features  
-- 10% lift in engagement through peer-led content  
-
----
-
-### Reflection  
-This project mirrors my belief that systems succeed when people feel seen.  
-
-Just as in curriculum design, sustainable growth in marketing begins with empathy, and flourishes through structure.  
-
-It’s a reminder that analytics tell us what’s working, but *stories remind us why it matters*.
+I would assess organic visibility, educator retention and engagement against baseline measures. This is a proposed campaign; no measured impact is claimed.
